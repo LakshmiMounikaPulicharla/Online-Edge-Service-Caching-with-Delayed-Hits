@@ -339,15 +339,4 @@ This repository is an independent implementation and experimental study based on
 
 ---
 
-## Author
 
-Lakshmi Mounika
-
-B.Tech, Computer Science and Engineering (Cyber Security)
-Indian Institute of Information Technology Kottayam
-
----
-
-## License
-
-A license has not yet been specified. Please review the licensing requirements for the reference paper and any third-party materials before choosing a license for this repository.
